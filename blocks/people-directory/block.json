@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "academica/people-directory",
+	"title": "People Directory",
+	"category": "academica-school",
+	"icon": "groups",
+	"description": "People cards grouped by department, with live search and department filters.",
+	"keywords": [ "staff", "teachers", "faculty", "team", "people" ],
+	"textdomain": "academica-companion",
+	"attributes": {
+		"department": { "type": "string", "default": "" },
+		"columns": { "type": "number", "default": 3 },
+		"showSearch": { "type": "boolean", "default": true },
+		"showFilter": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true }
+	},
+	"editorScript": "academica-school-kit-editor",
+	"style": "academica-school-kit"
+}

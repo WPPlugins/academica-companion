@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "academica/upcoming-events",
+	"title": "Upcoming Events",
+	"category": "academica-school",
+	"icon": "calendar-alt",
+	"description": "Shows the next school events, soonest first. Past events disappear automatically.",
+	"keywords": [ "calendar", "events", "school", "agenda" ],
+	"textdomain": "academica-companion",
+	"attributes": {
+		"count": { "type": "number", "default": 3 },
+		"category": { "type": "string", "default": "" },
+		"layout": { "type": "string", "enum": [ "list", "grid" ], "default": "list" },
+		"showExcerpt": { "type": "boolean", "default": false },
+		"showViewAll": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true }
+	},
+	"editorScript": "academica-school-kit-editor",
+	"style": "academica-school-kit"
+}

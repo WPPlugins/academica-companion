@@ -1,0 +1,117 @@
+/* Academica Companion admin screens. */
+
+/* Event details meta box */
+.ask-mb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px 20px;margin:8px 0}
+.ask-mb-grid label{display:block;font-weight:600;margin-bottom:4px}
+.ask-mb-grid input[type=text],.ask-mb-grid input[type=url],.ask-mb-grid input[type=date],.ask-mb-grid input[type=time]{width:100%}
+.ask-mb-wide{grid-column:1/-1}
+
+/* People list: photo column */
+.column-ask_photo{width:52px}
+.ask-admin-avatar .ask-avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;color:#fff;background:hsl(var(--ask-avatar-hue,210),45%,42%)}
+
+/* Setup page */
+
+/* =Setup page: same look as the Academica theme dashboard
+-------------------------------------------------------------- */
+.ask-setup{--ask-blue:var(--wp-admin-theme-color,#1b4f8f);--ask-blue-dark:var(--wp-admin-theme-color-darker-10,#143d6e);--ask-heading:#1d2327;--ask-icon:#0b7a6f;--ask-icon-bg:#e3f4f1;--ask-line:#dcdcde;--ask-muted:#50575e;max-width:1240px;margin:20px 20px 0 0;color:#1d2327}
+.ask-setup *{box-sizing:border-box}
+.ask-setup :focus-visible{outline:2px dotted var(--ask-heading);outline-offset:3px;box-shadow:none}
+
+.ask-setup__header{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border:1px solid var(--ask-line);padding:22px 28px;margin-bottom:24px}
+.ask-setup .ask-setup__title{display:flex;align-items:center;gap:14px;margin:0;padding:0;font-size:30px;font-weight:600;line-height:1.2;color:var(--ask-heading)}
+.ask-setup__badge{display:inline-block;padding:3px 10px;background:#f0f0f1;color:#1d2327;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.ask-setup__version{color:var(--ask-muted);font-size:13px}
+.ask-setup .wp-header-end{margin:0;border:0}
+.ask-setup .notice{margin:0 0 24px}
+
+.ask-setup__layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+.ask-setup__main{display:grid;gap:24px}
+.ask-setup__side{display:grid;gap:24px}
+
+.ask-panel{background:#fff;border:1px solid var(--ask-line);padding:32px 36px}
+.ask-panel h2{margin:0 0 12px;font-size:22px;font-weight:600;line-height:1.3;color:var(--ask-heading)}
+.ask-panel p{font-size:14px;line-height:1.6}
+.ask-panel__intro{margin:0 0 28px;max-width:640px;color:var(--ask-muted)}
+.ask-panel--danger{border-color:#f0c4c4}
+.ask-panel--danger h2{color:#8a1f11}
+
+/* Form */
+.ask-form{display:grid;gap:24px;max-width:640px}
+.ask-field label{display:block;margin-bottom:8px;font-size:15px;font-weight:600}
+.wp-core-ui .ask-setup .ask-field input[type="text"]{width:100%;max-width:460px;min-height:44px;padding:8px 12px;border:2px solid #6f777b;font-size:16px;box-shadow:none}
+.wp-core-ui .ask-setup .ask-field input[type="text"]:focus{border-color:var(--ask-blue);box-shadow:inset 0 0 0 1px var(--ask-blue);outline:3px solid transparent}
+.ask-help{margin:8px 0 0;color:var(--ask-muted)}
+.ask-options{display:grid;gap:12px;margin:0;padding:0;border:0}
+.ask-options legend{margin-bottom:10px;padding:0;font-size:15px;font-weight:600}
+.ask-option{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid var(--ask-line);cursor:pointer;line-height:1.5}
+.ask-option:hover{border-color:#8c8f94}
+.ask-option:has(input:checked){border-color:var(--ask-blue);background:color-mix(in srgb,var(--ask-blue) 5%,#fff)}
+.ask-option input[type="checkbox"]{margin:3px 0 0;flex-shrink:0}
+.ask-option strong{display:block;color:var(--ask-heading)}
+.ask-option span{color:var(--ask-muted)}
+
+/* Buttons, like the theme dashboard */
+.ask-button{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 16px;border:1px solid var(--ask-blue);border-radius:3px;background:#fff;color:var(--ask-blue);font-size:13px;font-weight:600;line-height:1.4;text-decoration:none;cursor:pointer}
+.ask-button:hover,.ask-button:focus{background:#f6f7f7;color:var(--ask-blue)}
+.ask-button--primary{background:var(--ask-blue);color:#fff}
+.ask-button--primary:hover,.ask-button--primary:focus{background:var(--ask-blue-dark);border-color:var(--ask-blue-dark);color:#fff}
+.ask-form .ask-button--primary{justify-self:start;min-height:46px;padding:10px 22px;font-size:15px}
+.ask-button--danger{border-color:#b32d2e;color:#b32d2e}
+.ask-button--danger:hover,.ask-button--danger:focus{background:#b32d2e;color:#fff}
+.ask-actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
+
+/* Line icons in soft rounded squares */
+.ask-icon-chip{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:44px;height:44px;background:var(--ask-icon-bg);color:var(--ask-icon)}
+.ask-icon-chip .ask-icon{width:24px;height:24px}
+.ask-icon-chip--small{width:34px;height:34px}
+.ask-icon-chip--small .ask-icon{width:19px;height:19px}
+
+/* Feature tiles */
+.ask-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+.ask-tile{padding:24px;border:1px solid var(--ask-line)}
+.ask-tile h3{margin:14px 0 8px;font-size:15px;font-weight:600;color:var(--ask-heading)}
+.ask-tile p{margin:0;color:var(--ask-muted)}
+
+/* What was created */
+.ask-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0 24px;padding:0;list-style:none}
+.ask-stats li{margin:0;padding:16px;border:1px solid var(--ask-line);color:var(--ask-muted)}
+.ask-stats strong{display:block;font-size:28px;font-weight:600;line-height:1.1;color:var(--ask-heading)}
+.ask-status{width:100%;border-collapse:collapse}
+.ask-status th,.ask-status td{padding:10px 0;border-top:1px solid #f0f0f1;vertical-align:top;text-align:left}
+.ask-status th{width:180px;padding-right:16px;font-weight:600}
+
+/* Sidebar, like the dashboard's */
+.ask-side{background:#fff;border:1px solid var(--ask-line);padding:28px}
+.ask-side h2{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:17px;font-weight:600;color:var(--ask-heading)}
+.ask-side p{margin:0;line-height:1.6;color:var(--ask-muted)}
+.ask-side .ask-actions{margin-top:20px}
+.ask-steps{margin:0;padding:0;list-style:none;counter-reset:ask-step}
+.ask-steps li{position:relative;margin:0;padding:0 0 14px 38px;line-height:1.5;counter-increment:ask-step;color:var(--ask-muted)}
+.ask-steps li:last-child{padding-bottom:0}
+.ask-steps li::before{content:counter(ask-step);position:absolute;top:0;left:0;width:26px;height:26px;border-radius:50%;background:var(--ask-blue);color:#fff;font-size:12px;font-weight:600;line-height:26px;text-align:center}
+.ask-steps a{font-weight:600;color:var(--ask-blue)}
+
+@media (max-width:1100px){
+	.ask-setup__layout{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:782px){
+	.ask-setup{margin-right:10px}
+	.ask-setup__header{flex-wrap:wrap;padding:18px 20px}
+	.ask-setup .ask-setup__title{font-size:24px}
+	.ask-panel{padding:24px 20px}
+	.ask-tiles,.ask-stats{grid-template-columns:minmax(0,1fr)}
+}
+
+/* Theme dashboard: the build panel inside Quick Start */
+.ask-setup--embedded{max-width:none;margin:0 0 30px;display:grid;gap:24px}
+.ask-setup--embedded .notice{margin:0}
+.ask-setup--embedded .ask-panel{padding:36px 40px}
+
+/* Setup page with another theme: "Works best with Academica" */
+.ask-panel--note{display:flex;gap:20px;align-items:flex-start}
+.ask-panel--note h2{font-size:18px;margin-bottom:8px}
+.ask-panel--note p{margin:0;max-width:640px;color:var(--ask-muted)}
+.ask-panel--note .ask-actions{margin-top:16px}
+
+.ask-setup--embedded .ask-panel--build{border:2px solid var(--ask-blue)}

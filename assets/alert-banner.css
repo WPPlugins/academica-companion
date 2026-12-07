@@ -1,0 +1,10 @@
+/* Announcement banner (Customize > Announcement banner). */
+.academica-alert{font-size:15px;line-height:1.5;color:#fff;background:#1b4f8f}
+.academica-alert[hidden]{display:none}
+.academica-alert--warning{background:#F5B700;color:#1d1d1d}
+.academica-alert--emergency{background:#B3261E}
+.academica-alert__inner{max-width:1170px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:16px}
+.academica-alert__message{margin:0;flex:1;font-weight:600}
+.academica-alert__link{color:inherit;text-decoration:underline;margin-left:8px;font-weight:700}
+.academica-alert__close{background:none;border:0;color:inherit;font-size:26px;line-height:1;cursor:pointer;padding:0 4px}
+.academica-alert__link:focus-visible,.academica-alert__close:focus-visible{outline:2px dotted currentColor;outline-offset:2px}
